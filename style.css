@@ -1,0 +1,125 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #6e310d;
+    color: #000000;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #6e310d;
+    color: #000000;
+    padding: 20px;
+    text-align: center;
+}
+
+ header h1 {
+    font-size: 35px;
+ }
+
+nav a {
+    display: inline-block;
+    color: #000000;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin: 5px;
+}
+
+nav a:hover {
+    background-color: #680909;
+    color: #0a0a0a;
+    border-radius: 5px;
+}
+
+.hero {
+    background-image: url('img2.jpeg');
+    background-size: cover;
+    color: #000000;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 50px;
+}
+
+.hero p {
+    font-size: 20px;
+}
+
+#menu {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+#menu h2 {
+    font-size: 40px;
+}
+
+.menu-card {
+
+    display: inline-block;
+    width: 25%;
+    background-color: rgb(78, 56, 23);
+    padding: 20px;
+    margin: 15px;
+    border: 2px solid #854f2c;
+    border-radius: 10px;
+    vertical-align: top;
+}
+
+.menu-card h3 {
+    color: #795548;
+}
+.menu-card p {
+    line-height: 1.5;
+}
+
+.featured {
+    background-color: rgb(78, 56, 23);
+    outline: 3px solid #795548;
+}
+
+.workspace {
+    background-image: url('img1.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.workspace h2 {
+    font-size: 35px;
+}
+.workspace p {
+    font-size: 20px;
+}
+.reviews {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.review-box {
+    background-color: white;
+    border: 2px solid #8a6538;
+    width: 60%;
+    height: 120px;
+    margin: 20px auto;
+    padding: 20px;
+    overflow-y: auto;
+    line-height: 1.8;
+    border-radius: 10px;
+}
+
+footer {
+    background-color: #3e2723;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    color: #774b14;
+}
